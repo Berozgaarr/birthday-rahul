@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Surprise 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1 -->
+<div class="screen active" id="screen1">
+  <h1>Aaj mere bhai ka birthday hai… 🎉</h1>
+  <button class="btn" onclick="showScreen(2)">Ready ho? 😏</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div class="screen" id="screen2">
+  <h1>Bina drama ke birthday ka kya maza 😎</h1>
+  <button class="btn spicy" onclick="showScreen(3)">Thoda chatpata ho jaaye 🔥</button>
+</div>
+
+<!-- SCREEN 3 -->
+<div class="screen" id="screen3">
+  <h1 class="birthday-text">
+    Happy Birthday 
+    <span class="scratch">Khushi</span>
+    <span class="real-name">Rahul</span> 🎂
+  </h1>
+
+  <button class="btn glow" id="musicBtn">▶ Play Birthday Song</button>
+</div>
+
+<!-- SCREEN 4 -->
+<div class="screen" id="screen4">
+  <h1>Party sajate hain 🎈</h1>
+  <button class="btn spicy" onclick="decorateParty()">✨ Let’s Decorate ✨</button>
+</div>
+
+<!-- SCREEN 5 -->
+<div class="screen" id="screen5">
+  <h1>Cake Time Bhadwe 🎂</h1>
+
+  <div id="cake-area">
+    <div id="candles">
+      <span>🕯</span><span>🕯</span><span>🕯</span>
+    </div>
+    <div id="cake">🎂</div>
+  </div>
+
+  <p id="hint">🔪 Cake cut kar Chutiye!</p>
+</div>
+
+<div id="balloons"></div>
+<audio id="song" loop src="birthday.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
